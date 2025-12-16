@@ -1,0 +1,836 @@
+{
+  "version": 2,
+  "exportedAt": "2025-12-16T00:00:00Z",
+  "records": [
+    {
+      "id": "rec_scranaphthoylindolesjwh_018_1",
+      "categoria": "SCRA",
+      "famiglia": "Naphthoylindoles",
+      "sottofamiglia": "Aminoalkylindoles (JWH)",
+      "nome": "JWH-018",
+      "cues": "JWH-",
+      "note": "Forme: Herbal blends / polveri. Note: GC-MS/LC-MS; spesso composti storici 'Spice'",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scranaphthoylindolesjwh_073_2",
+      "categoria": "SCRA",
+      "famiglia": "Naphthoylindoles",
+      "sottofamiglia": "Aminoalkylindoles (JWH)",
+      "nome": "JWH-073",
+      "cues": "JWH-",
+      "note": "Forme: Herbal blends / polveri. Note: GC-MS/LC-MS; classe storica",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraphenylacetylindolesjwh_250_3",
+      "categoria": "SCRA",
+      "famiglia": "Phenylacetylindoles",
+      "sottofamiglia": "Benzoylindoles (JWH)",
+      "nome": "JWH-250",
+      "cues": "JWH-",
+      "note": "Forme: Herbal blends / polveri. Note: GC-MS/LC-MS; classe storica",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scracyclohexylphenolscp_47_497_4",
+      "categoria": "SCRA",
+      "famiglia": "Cyclohexylphenols",
+      "sottofamiglia": "Non-classical THC-like",
+      "nome": "CP 47,497",
+      "cues": "CP 47,497",
+      "note": "Forme: Herbal blends (storico). Note: GC-MS/LC-MS",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraclassical_cannabinoidshu_2_5",
+      "categoria": "SCRA",
+      "famiglia": "Classical cannabinoids",
+      "sottofamiglia": "Dibenzopirani (HU-)",
+      "nome": "HU-210",
+      "cues": "HU-",
+      "note": "Forme: Polveri (raro sul mercato consumer). Note: GC-MS/LC-MS; riferimento in letteratura",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scranaphthylmethylindoles_esem_6",
+      "categoria": "SCRA",
+      "famiglia": "Naphthylmethylindoles",
+      "sottofamiglia": "Storici (es. JWH-)",
+      "nome": "— (esempio aggiungibile)",
+      "cues": "naphthylmethyl-",
+      "note": "Forme: Variabile. Note: Usa struttura (tail/core/linker/linked group) per classificare",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraindazole_indole_3_carbossa_7",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "sottofamiglia": "PINACA/INACA/BINACA",
+      "nome": "MDMB-4en-PINACA",
+      "cues": "PINACA",
+      "note": "Forme: Herbal spruzzati; e-liquid; polveri. Note: LC-HRMS raccomandato; aggiornare librerie spesso",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/14035/Synthetic-cannabinoids-in-Europe-EMCDDA-technical-report.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraindazole_indole_3_carbossa_8",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "sottofamiglia": "BICA/BINACA",
+      "nome": "4F-MDMB-BICA",
+      "cues": "BICA",
+      "note": "Forme: Herbal spruzzati; e-liquid. Note: Conferma con HRMS/standard; attenzione a isobari",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/14035/Synthetic-cannabinoids-in-Europe-EMCDDA-technical-report.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraindazole_indole_3_carbossa_9",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "sottofamiglia": "CHMINACA/CHMICA",
+      "nome": "ADB-CHMINACA",
+      "cues": "CHMINACA",
+      "note": "Forme: Herbal spruzzati; polveri. Note: Spesso alta potenza; LC-HRMS/GC-MS",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/14035/Synthetic-cannabinoids-in-Europe-EMCDDA-technical-report.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scraindazole_indole_3_carbossa_10",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "sottofamiglia": "FUBINACA/AB-FUBINACA",
+      "nome": "AMB-FUBINACA",
+      "cues": "FUBINACA",
+      "note": "Forme: Herbal spruzzati. Note: Conferma con LC-MS/MS",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/14035/Synthetic-cannabinoids-in-Europe-EMCDDA-technical-report.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scracumyl_derivativescumyl_4cn_11",
+      "categoria": "SCRA",
+      "famiglia": "Cumyl-derivatives",
+      "sottofamiglia": "CUMYL-...BINACA",
+      "nome": "CUMYL-4CN-BINACA",
+      "cues": "CUMYL",
+      "note": "Forme: Herbal spruzzati; polveri. Note: Attenzione a nitrili; LC-HRMS",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/14035/Synthetic-cannabinoids-in-Europe-EMCDDA-technical-report.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scranaphthoylpyrroles_esempio__12",
+      "categoria": "SCRA",
+      "famiglia": "Naphthoylpyrroles",
+      "sottofamiglia": "Storici",
+      "nome": "— (esempio aggiungibile)",
+      "cues": "naphthoylpyrrole",
+      "note": "Forme: Variabile. Note: Categoria storica EUDA",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_scranaphthylmethylindenes_esem_13",
+      "categoria": "SCRA",
+      "famiglia": "Naphthylmethylindenes",
+      "sottofamiglia": "Storici",
+      "nome": "— (esempio aggiungibile)",
+      "cues": "naphthylmethylindene",
+      "note": "Forme: Variabile. Note: Categoria storica EUDA",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_semi_sinteticiidrogenatihhc_mi_14",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Idrogenati",
+      "sottofamiglia": "HHC",
+      "nome": "HHC (miscela di epimeri)",
+      "cues": "HHC",
+      "note": "Forme: Vape, oli, edibili, 'canapa light' addizionata. Note: Separazione epimeri possibile con metodi cromatografici; stereochimica rilevante",
+      "fonte": "https://www.euda.europa.eu/system/files/documents/2023-04/emcdda-technical-report-hhc-and-related-substances.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_semi_sinteticiacetatihhc_o_ace_15",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Acetati",
+      "sottofamiglia": "HHC-O",
+      "nome": "HHC-O (acetato)",
+      "cues": "HHC-O",
+      "note": "Forme: Vape/oli. Note: Alcuni immunoassay possono non rilevare l'acetato (cross-reattività)",
+      "fonte": "https://www.euda.europa.eu/system/files/documents/2023-04/emcdda-technical-report-hhc-and-related-substances.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_semi_sinteticilong_chain_phoro_16",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Long-chain (phorol)",
+      "sottofamiglia": "THCP/HHC-P",
+      "nome": "Δ9-THCP / HHC-P (marketing)",
+      "cues": "THCP, HHC-P",
+      "note": "Forme: Vape/oli/edibili. Note: Conferma indispensabile con HRMS/NMR se claim di etichetta",
+      "fonte": "https://www.euda.europa.eu/topics/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_semi_sinteticialtroh4_cbd_hhch_17",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Altro",
+      "sottofamiglia": "H4-CBD / HHCH",
+      "nome": "H4-CBD / HHCH (marketing)",
+      "cues": "H4-CBD, HHCH",
+      "note": "Forme: Vape/oli. Note: Mercato dinamico: verificare sempre con analisi",
+      "fonte": "https://www.euda.europa.eu/topics/synthetic-cannabinoids_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticipyrrolidino_18",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "sottofamiglia": "α-PVP / MDPV / analoghi",
+      "nome": "alpha-PVP",
+      "cues": "α-PVP, a-PVP, PVP",
+      "note": "Forme: Polveri; cristalli; capsule. Note: HRMS non-target + LC-MS/MS; spesso varianti; aggiornare librerie",
+      "fonte": "https://www.euda.europa.eu/publications/european-drug-report/2025/synthetic-stimulants_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticipyrrolidino_19",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "sottofamiglia": "α-PVP / MDPV / analoghi",
+      "nome": "MDPV",
+      "cues": "MDPV",
+      "note": "Forme: Polveri. Note: Classe storica; conferma GC/LC-MS",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticipyrrolidino_20",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "sottofamiglia": "α-PVP / MDPV / analoghi",
+      "nome": "alpha-PHP",
+      "cues": "α-PHP",
+      "note": "Forme: Polveri; cristalli. Note: In EWS (sequestri); conferma LC-MS/HRMS",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticipyrrolidino_21",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "sottofamiglia": "α-PVP / MDPV / analoghi",
+      "nome": "alpha-PHiP",
+      "cues": "α-PHiP",
+      "note": "Forme: Polveri; cristalli. Note: In grandi sequestri; copertura HRMS utile",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticimethcathino_22",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "sottofamiglia": "MMC/CMC series",
+      "nome": "3-MMC",
+      "cues": "3-MMC",
+      "note": "Forme: Polveri; cristalli; capsule. Note: Molto segnalato in UE; confermare con standard; attenzione a isomeri posizionali",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticimethcathino_23",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "sottofamiglia": "MMC/CMC series",
+      "nome": "4-MMC (mephedrone)",
+      "cues": "4-MMC, mephedrone",
+      "note": "Forme: Polveri; cristalli. Note: Presente in monitoraggi/ESCAPE; confermare",
+      "fonte": "https://www.euda.europa.eu/publications/european-drug-report/2025/synthetic-stimulants_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticimethcathino_24",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "sottofamiglia": "MMC/CMC series",
+      "nome": "3-CMC / 4-CMC",
+      "cues": "3-CMC, 4-CMC",
+      "note": "Forme: Polveri; cristalli. Note: Tra le più frequenti per numero di sequestri; include in pannelli",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticibeta_keto_e_25",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Beta-keto entactogens",
+      "sottofamiglia": "βk-MDMA analoghi",
+      "nome": "Methylone (βk-MDMA)",
+      "cues": "methylone, bk-MDMA",
+      "note": "Forme: Polveri; compresse. Note: Esempio in drug profile; conferma LC/GC-MS",
+      "fonte": "https://www.euda.europa.eu/publications/drug-profiles/synthetic-cathinones_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticiother_cathi_26",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Other cathinones",
+      "sottofamiglia": "NEP/NEH series",
+      "nome": "NEP (N-ethylnorpentedrone)",
+      "cues": "NEP, N-ethylnorpentedrone",
+      "note": "Forme: Polveri; capsule. Note: Initial report disponibile; includere in pannelli NPS",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/43958/1/EUDA_initial-report-nep.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_cathinoni_sinteticiother_cathi_27",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Other cathinones",
+      "sottofamiglia": "Eutylone / analoghi",
+      "nome": "Eutylone",
+      "cues": "eutylone",
+      "note": "Forme: Polveri; compresse. Note: Spesso in contesti polydrug; conferma LC-MS/HRMS",
+      "fonte": "https://www.euda.europa.eu/publications/european-drug-report/2025/synthetic-stimulants_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_oppioidi_sinteticinitazenesiso_28",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "sottofamiglia": "2-benzylbenzimidazole opioids",
+      "nome": "Isotonitazene",
+      "cues": "isotonitazene",
+      "note": "Forme: Polveri; compresse contraffatte. Note: Altissima potenza; conferma LC-MS/HRMS; priorità tossicovigilanza",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/13402/emcdda-Risk-Assessment-Report-on-isotonitazene.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_oppioidi_sinteticinitazenespro_29",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "sottofamiglia": "2-benzylbenzimidazole opioids",
+      "nome": "Protonitazene / Metonitazene",
+      "cues": "protonitazene, metonitazene",
+      "note": "Forme: Compresse; polveri. Note: Esempi di switch dopo controlli; tenere in watchlist",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_oppioidi_sinteticifentanyls_an_30",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Fentanyls & analoghi",
+      "sottofamiglia": "Fentanyl analogues",
+      "nome": "Carfentanil",
+      "cues": "carfentanil",
+      "note": "Forme: Polveri; miscele; compresse. Note: Rischio elevato; conferma LC-MS; attenzione a tagli e mis-selling",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/production_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_oppioidi_sinteticialtri_oppioi_31",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Altri oppioidi NPS",
+      "sottofamiglia": "U-series / altri",
+      "nome": "U-47700 (esempio storico)",
+      "cues": "U-47700",
+      "note": "Forme: Polveri; compresse. Note: In letteratura e monitoraggi NPS; coprire con HRMS",
+      "fonte": "https://www.euda.europa.eu/topics/nps_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_oppioidi_sinteticialtri_farmac_32",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Altri (farmaci deviati)",
+      "sottofamiglia": "Medicinali psicoattivi non controllati",
+      "nome": "Tramadolo / pregabalin (deviazione)",
+      "cues": "tramadol, pregabalin",
+      "note": "Forme: Compresse. Note: Attenzione al canale 'medicinali'; differenziare da NPS sintetici",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_nuove_benzodiazepinethienotria_33",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Thienotriazolodiazepines",
+      "sottofamiglia": "Etizolam-like",
+      "nome": "Etizolam",
+      "cues": "etizolam",
+      "note": "Forme: Compresse; polveri; fake diazepam/alprazolam. Note: Spesso in compresse contraffatte; rischio con alcol/oppiacei",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply/benzodiazepines_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_nuove_benzodiazepinetriazolobe_34",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Triazolobenzodiazepines",
+      "sottofamiglia": "Alprazolam-like",
+      "nome": "Flualprazolam",
+      "cues": "flualprazolam",
+      "note": "Forme: Compresse. Note: Sostanza citata in review EUDA; monitorare sostituti dopo controllo",
+      "fonte": "https://www.euda.europa.eu/system/files/publications/13759/TD0221596ENN_002.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_nuove_benzodiazepinetriazolobe_35",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Triazolobenzodiazepines",
+      "sottofamiglia": "Bromazolam-like",
+      "nome": "Bromazolam",
+      "cues": "bromazolam",
+      "note": "Forme: Compresse. Note: Esempio di sostituzione di mercato; attenzione a fake medicines",
+      "fonte": "https://www.euda.europa.eu/publications/eu-drug-markets/new-psychoactive-substances/distribution-and-supply_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_nuove_benzodiazepinealtriflubr_36",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Altri",
+      "sottofamiglia": "Flubromazolam & analoghi",
+      "nome": "Flubromazolam",
+      "cues": "flubromazolam",
+      "note": "Forme: Compresse; polveri. Note: Segnalato come possibile re-emergenza; rischio overdose con depressori",
+      "fonte": "https://www.euda.europa.eu/news/2021/6/report-highlights-public-health-risks-and-increasing-availability-designer-benzodiazepines-europe_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_dissociativiarylcyclohexylamin_37",
+      "categoria": "Dissociativi",
+      "famiglia": "Arylcyclohexylamines",
+      "sottofamiglia": "Ketamine analogues",
+      "nome": "2F-DCK",
+      "cues": "2F-DCK, 2-fluoro-DCK",
+      "note": "Forme: Polveri; cristalli. Note: Analisi in matrici biologiche: LC-MS/HRMS; attenzione a metaboliti",
+      "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11356074/",
+      "rischio": ""
+    },
+    {
+      "id": "rec_dissociativiarylcyclohexylamin_38",
+      "categoria": "Dissociativi",
+      "famiglia": "Arylcyclohexylamines",
+      "sottofamiglia": "PCP/PCE analogues",
+      "nome": "3-MeO-PCE / 3-MeO-PCP",
+      "cues": "3-MeO-PCE, 3-MeO-PCP",
+      "note": "Forme: Polveri. Note: Copertura ACH in HRMS; attenzione a co-uso polydrug",
+      "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11356074/",
+      "rischio": ""
+    },
+    {
+      "id": "rec_dissociatividiarylethylaminesd_39",
+      "categoria": "Dissociativi",
+      "famiglia": "Diarylethylamines",
+      "sottofamiglia": "Diphenidine family",
+      "nome": "Diphenidine (esempio)",
+      "cues": "diphenidine",
+      "note": "Forme: Polveri. Note: NPS dissociativi: includere librerie; conferma HRMS",
+      "fonte": "https://www.euda.europa.eu/topics/nps_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_feniletilammine_psichedelichen_40",
+      "categoria": "Feniletilammine psichedeliche",
+      "famiglia": "NBOMe/NBOH",
+      "sottofamiglia": "25x-NBOMe",
+      "nome": "25I-NBOMe",
+      "cues": "25I-NBOMe",
+      "note": "Forme: Blotter; polveri; mis-selling LSD. Note: Joint report EMCDDA-Europol; alta potenza; conferma LC-MS/HRMS",
+      "fonte": "https://www.euda.europa.eu/publications/joint-report/25I-NBOMe_en",
+      "rischio": ""
+    },
+    {
+      "id": "rec_feniletilammine_psichedeliche2_41",
+      "categoria": "Feniletilammine psichedeliche",
+      "famiglia": "2C-x",
+      "sottofamiglia": "2C series",
+      "nome": "2C-B (esempio)",
+      "cues": "2C-B",
+      "note": "Forme: Compresse; polveri. Note: Valutazione tossicità/effetti in letteratura; conferma analitica necessaria",
+      "fonte": "https://www.mdpi.com/1424-8247/16/8/1158",
+      "rischio": ""
+    },
+    {
+      "id": "rec_feniletilammine_psichedelichen_42",
+      "categoria": "Feniletilammine psichedeliche",
+      "famiglia": "NBOMe/NBOH",
+      "sottofamiglia": "25x-NBOMe",
+      "nome": "25B-NBOMe / 25C-NBOMe",
+      "cues": "25B-NBOMe, 25C-NBOMe",
+      "note": "Forme: Blotter. Note: Copertura ampia richiesta per analoghi; HRMS utile",
+      "fonte": "https://iris.unife.it/retrieve/5f607d6c-e4e9-493b-99b6-43e2cd7b6c7c/ijms-26-02815-v2.pdf",
+      "rischio": ""
+    },
+    {
+      "id": "rec_tryptaminedmt_derived4_aco_dmt_43",
+      "categoria": "Tryptamine",
+      "famiglia": "DMT-derived",
+      "sottofamiglia": "4-substituted tryptamines",
+      "nome": "4-AcO-DMT",
+      "cues": "4-AcO-DMT",
+      "note": "Forme: Polveri; capsule. Note: UNODC EWA: gruppo tryptamines; conferma LC-MS/HRMS",
+      "fonte": "https://www.unodc.org/LSS/substancegroup/Details/68c027b6-0ed9-4c07-a139-7f1ca7ffce84",
+      "rischio": ""
+    },
+    {
+      "id": "rec_tryptaminedmt_derived5_meo_dmt_44",
+      "categoria": "Tryptamine",
+      "famiglia": "DMT-derived",
+      "sottofamiglia": "5-MeO series",
+      "nome": "5-MeO-DMT",
+      "cues": "5-MeO-DMT",
+      "note": "Forme: Polveri; vaping. Note: UNODC EWA; conferma LC-MS/HRMS; attenzione a mis-selling",
+      "fonte": "https://www.unodc.org/LSS/substancegroup/Details/68c027b6-0ed9-4c07-a139-7f1ca7ffce84",
+      "rischio": ""
+    }
+  ],
+  "patterns": [
+    {
+      "id": "pat_1",
+      "pattern": "MDMB\\-",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "peso": 0.75,
+      "note": "Naming tipico EUDA per SCRAs"
+    },
+    {
+      "id": "pat_2",
+      "pattern": "PINACA",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "peso": 0.75,
+      "note": "Tail -PINACA/-BINACA ricorrente"
+    },
+    {
+      "id": "pat_3",
+      "pattern": "BINACA",
+      "categoria": "SCRA",
+      "famiglia": "Indazole/Indole-3-carbossammidi",
+      "peso": 0.75,
+      "note": "Ricorre in diversi SCRAs"
+    },
+    {
+      "id": "pat_4",
+      "pattern": "JWH\\-",
+      "categoria": "SCRA",
+      "famiglia": "Naphthoylindoles",
+      "peso": 0.75,
+      "note": "Classe storica spice"
+    },
+    {
+      "id": "pat_5",
+      "pattern": "HU\\-",
+      "categoria": "SCRA",
+      "famiglia": "Classical cannabinoids",
+      "peso": 0.75,
+      "note": "Classical cannabinoids"
+    },
+    {
+      "id": "pat_6",
+      "pattern": "CP\\ 47,",
+      "categoria": "SCRA",
+      "famiglia": "Cyclohexylphenols",
+      "peso": 0.75,
+      "note": "CP 47,497-like"
+    },
+    {
+      "id": "pat_7",
+      "pattern": "CUMYL",
+      "categoria": "SCRA",
+      "famiglia": "Cumyl-derivatives",
+      "peso": 0.75,
+      "note": "Cumyl group naming"
+    },
+    {
+      "id": "pat_8",
+      "pattern": "HHC\\-O",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Acetati",
+      "peso": 0.75,
+      "note": "Semi-sintetici apparsi in EU 2022"
+    },
+    {
+      "id": "pat_9",
+      "pattern": "HHC",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Idrogenati",
+      "peso": 0.75,
+      "note": "HHC spesso in vapes/edibili"
+    },
+    {
+      "id": "pat_10",
+      "pattern": "THC\\-P",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Long-chain (phorol)",
+      "peso": 0.75,
+      "note": "Long-chain cannabinoids"
+    },
+    {
+      "id": "pat_11",
+      "pattern": "HHC\\-P",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Long-chain (phorol)",
+      "peso": 0.75,
+      "note": "Long-chain cannabinoids"
+    },
+    {
+      "id": "pat_12",
+      "pattern": "H4\\-CBD",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Altro",
+      "peso": 0.75,
+      "note": "Semi-sintetici; claim marketing"
+    },
+    {
+      "id": "pat_13",
+      "pattern": "HHCH",
+      "categoria": "Semi-sintetici",
+      "famiglia": "Altro",
+      "peso": 0.75,
+      "note": "Semi-sintetici; claim marketing"
+    },
+    {
+      "id": "pat_14",
+      "pattern": "alpha\\-PVP",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "peso": 0.75,
+      "note": "Cathinone spesso rilevato"
+    },
+    {
+      "id": "pat_15",
+      "pattern": "α\\-PVP",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "peso": 0.75,
+      "note": "Cathinone spesso rilevato"
+    },
+    {
+      "id": "pat_16",
+      "pattern": "PHiP",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "peso": 0.75,
+      "note": "Grande quota in sequestri"
+    },
+    {
+      "id": "pat_17",
+      "pattern": "alpha\\-PHP",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Pyrrolidinophenones",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_18",
+      "pattern": "3\\-MMC",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "peso": 0.75,
+      "note": "Tra i top sequestri"
+    },
+    {
+      "id": "pat_19",
+      "pattern": "4\\-MMC",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_20",
+      "pattern": "mephedrone",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "peso": 0.75,
+      "note": "Sinonimo 4-MMC"
+    },
+    {
+      "id": "pat_21",
+      "pattern": "3\\-CMC",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_22",
+      "pattern": "4\\-CMC",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Methcathinones",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_23",
+      "pattern": "NEP",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Other cathinones",
+      "peso": 0.75,
+      "note": "Initial report EUDA"
+    },
+    {
+      "id": "pat_24",
+      "pattern": "eutylone",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Other cathinones",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_25",
+      "pattern": "methylone",
+      "categoria": "Cathinoni sintetici",
+      "famiglia": "Beta-keto entactogens",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_26",
+      "pattern": "nitazene",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "peso": 0.75,
+      "note": "Termine famiglia; crescente impatto in Europa; usare watchlist e HRMS"
+    },
+    {
+      "id": "pat_27",
+      "pattern": "isotonitazene",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "peso": 0.75,
+      "note": "Risk assessment EUDA"
+    },
+    {
+      "id": "pat_28",
+      "pattern": "protonitazene",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_29",
+      "pattern": "metonitazene",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Nitazenes",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_30",
+      "pattern": "fentan",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Fentanyls & analoghi",
+      "peso": 0.75,
+      "note": "Matching 'fentan' cattura fentanyl/carfentanil"
+    },
+    {
+      "id": "pat_31",
+      "pattern": "carfentanil",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Fentanyls & analoghi",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_32",
+      "pattern": "U\\-47700",
+      "categoria": "Oppioidi sintetici",
+      "famiglia": "Altri oppioidi NPS",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_33",
+      "pattern": "etizolam",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Thienotriazolodiazepines",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_34",
+      "pattern": "flualprazolam",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Triazolobenzodiazepines",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_35",
+      "pattern": "bromazolam",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Triazolobenzodiazepines",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_36",
+      "pattern": "flubromazolam",
+      "categoria": "Nuove benzodiazepine",
+      "famiglia": "Altri",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_37",
+      "pattern": "2F\\-DCK",
+      "categoria": "Dissociativi",
+      "famiglia": "Arylcyclohexylamines",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_38",
+      "pattern": "3\\-MeO\\-",
+      "categoria": "Dissociativi",
+      "famiglia": "Arylcyclohexylamines",
+      "peso": 0.75,
+      "note": "Pattern generico per 3-MeO-PCP/PCE ecc."
+    },
+    {
+      "id": "pat_39",
+      "pattern": "diphenidine",
+      "categoria": "Dissociativi",
+      "famiglia": "Diarylethylamines",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_40",
+      "pattern": "NBOMe",
+      "categoria": "Feniletilammine psichedeliche",
+      "famiglia": "NBOMe/NBOH",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_41",
+      "pattern": "2C\\-",
+      "categoria": "Feniletilammine psichedeliche",
+      "famiglia": "2C-x",
+      "peso": 0.75,
+      "note": "Pattern generico per 2C-x"
+    },
+    {
+      "id": "pat_42",
+      "pattern": "4\\-AcO\\-",
+      "categoria": "Tryptamine",
+      "famiglia": "DMT-derived",
+      "peso": 0.75,
+      "note": "—"
+    },
+    {
+      "id": "pat_43",
+      "pattern": "5\\-MeO\\-",
+      "categoria": "Tryptamine",
+      "famiglia": "DMT-derived",
+      "peso": 0.75,
+      "note": "—"
+    }
+  ]
+}
